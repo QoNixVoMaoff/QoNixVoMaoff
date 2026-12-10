@@ -11,5 +11,3 @@
                           𝟐𝟎𝟎𝟔.𝟎𝟕.𝟏𝟒                   ommggff                          ((
               .
 
-<
-<img width="200" height="200" alt=
