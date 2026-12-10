@@ -1,16 +1,17 @@
-не пользуюсь данным аккаунтом
+не пользуюсь данным аккаунтом в целях знакомств или инфо. 
 
 
-<img width="1280" height="568" alt="photo_2026-08-20_08-50-04" src="https://github.com/user-attachments/assets/14b682e6-5a89-49ea-a86b-d47674a71441" />
-  
+<img width="735" height="490" alt="bc9c96b3325dff8aa17a7c77427950d4" src="https://github.com/user-attachments/assets/8d0cc240-8abd-4c52-b383-aa57f2442821" />
+
+
 
 
 
 
 
                                                             
-           ദ്ദി◝ ⩊ ◜.ᐟ     
+           fuck.ᐟ     
            
-                          𝟐𝟎𝟎𝟔.𝟎𝟕.𝟏𝟒                   ommggff                          ((
+                         14.07    𝟐𝟎𝟎𝟔.                  ommgg                      ((
               .
 
